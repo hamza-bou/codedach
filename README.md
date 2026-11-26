@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CodeStash
 
-## Getting Started
+CodeStash is a developer knowledge hub designed to keep useful resources in one searchable, organized place. Save the snippets, prompts, commands, notes, files, images, and links you rely on, then group them into collections for quick access.
 
-First, run the development server:
+## Product direction
+
+CodeStash aims to help developers spend less time searching across chat histories, editor notes, bookmarks, and scattered files. The planned experience includes:
+
+- **Typed resources:** snippets, prompts, commands, notes, files, images, and links.
+- **Collections and tags:** organize related resources, including items that belong to multiple collections.
+- **Search:** find resources by title, content, tag, or type.
+- **Everyday tools:** favorites, pinned items, recent items, markdown editing, and data import/export.
+- **AI assistance:** planned Pro features include tag suggestions, summaries, code explanations, and prompt optimization.
+
+These are product goals, not claims that the features are already available.
+
+## Project status
+
+This repository is an early Next.js scaffold. The current application is a minimal homepage; authentication, persistence, resource management, search, and the planned integrations have not been implemented yet.
+
+## Technology
+
+The current application uses:
+
+- Next.js 16 with the App Router
+- React 19
+- TypeScript
+- Tailwind CSS 4
+
+The planned backend architecture is documented in [context/project-overview.md](context/project-overview.md). It describes Prisma 7 with PostgreSQL, NextAuth, Cloudflare R2, Stripe, and OpenAI; these services are not configured in the current scaffold.
+
+## Getting started
+
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev        # Start the development server
+npm run lint       # Run ESLint
+npx tsc --noEmit   # Check TypeScript types
+npm run build      # Create a production build
+npm start          # Serve a production build
+```
 
-## Learn More
+## Project documentation
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [context/project-overview.md](context/project-overview.md) for the product requirements, planned data model, architecture, and UI direction.
